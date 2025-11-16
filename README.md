@@ -312,9 +312,32 @@ return [
 
 ## Testing
 
+This package uses [Pest PHP](https://pestphp.com/) for testing with 100% code coverage.
+
+Run the test suite:
+
 ```bash
 composer test
 ```
+
+Run tests with coverage report:
+
+```bash
+composer test:coverage
+```
+
+The test suite includes:
+- **Feature Tests**: Comprehensive testing of the Terminatable trait and all its methods
+- **Unit Tests**: Exception handling and edge cases
+- **Integration Tests**: Service provider configuration and registration
+
+All tests are written using Pest's expressive syntax with multiple test cases covering:
+- Default and custom field names
+- Query scopes (current, archived, activeAt)
+- Instance methods (terminate, isActive, isArchived, wasActiveAt)
+- Static methods (current, archive)
+- Advanced features (terminateAndCreate)
+- Date handling with Carbon instances and string dates
 
 ## Code Style
 

@@ -2,11 +2,12 @@
 /vendor/
 composer.lock
 
-# PHPUnit
+# PHPUnit / Pest
 .phpunit.cache/
 .phpunit.result.cache
 coverage/
 .coverage/
+.pest/
 
 # IDE
 .idea/

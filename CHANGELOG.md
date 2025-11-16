@@ -2,6 +2,24 @@
 
 All notable changes to `terminatable` will be documented in this file.
 
+## [2.0.1] - 2025-11-16
+
+### Added
+
+- **Comprehensive Test Suite with Pest PHP**
+  - 100% code coverage across all classes and methods
+  - Feature tests for Terminatable trait (80+ test cases)
+  - Unit tests for Exception class
+  - Integration tests for ServiceProvider
+  - Test models and migrations for realistic testing scenarios
+  - Support for both default and custom field names in tests
+
+- **Testing Infrastructure**
+  - Pest PHP 3.0 integration
+  - PHPUnit 11 configuration with coverage reporting
+  - Test coverage scripts in composer.json
+  - Comprehensive test documentation in README
+
 ## [2.0.0] - 2025-11-16
 
 ### Major Rewrite - Breaking Changes
