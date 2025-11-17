@@ -1,10 +1,14 @@
 {
     "name": "salahmyn/terminatable",
-    "description": "A Laravel package for archeving models",   
+    "description": "A modern Laravel package for archiving models with time-based records",
     "keywords": [
         "laravel",
+        "laravel-12",
         "terminatable",
-        "database"
+        "archiving",
+        "eloquent",
+        "database",
+        "temporal-data"
     ],
     "license": "MIT",
     "authors": [
@@ -15,16 +19,24 @@
     ],
     "minimum-stability": "stable",
     "require": {
-        "php": ">=5.4.0",
-        "illuminate/support": "5.6.*"
+        "php": "^8.3",
+        "illuminate/support": "^12.0",
+        "illuminate/database": "^12.0"
     },
     "require-dev": {
-        "orchestra/testbench": "3.6.*",
-        "phpunit/phpunit": "~7.0"
+        "laravel/pint": "^1.0",
+        "orchestra/testbench": "^10.0",
+        "pestphp/pest": "^3.0",
+        "pestphp/pest-plugin-laravel": "^3.0"
     },
     "autoload": {
         "psr-4": {
-            "Salahmyn\\Terminatable\\": "src/Terminatable/"
+            "Salahmyn\\Terminatable\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Salahmyn\\Terminatable\\Tests\\": "tests/"
         }
     },
     "extra": {
@@ -33,5 +45,15 @@
                 "Salahmyn\\Terminatable\\TerminatableServiceProvider"
             ]
         }
+    },
+    "config": {
+        "sort-packages": true,
+        "preferred-install": "dist",
+        "optimize-autoloader": true
+    },
+    "scripts": {
+        "test": "vendor/bin/pest",
+        "test:coverage": "vendor/bin/pest --coverage --min=100",
+        "format": "vendor/bin/pint"
     }
 }
